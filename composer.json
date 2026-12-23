@@ -1,0 +1,11 @@
+{
+  "name":"plandalf/automad-plandalf",
+  "description":"Buy buttons, Checkouts and Deadline timers for Automad 1",
+  "type":"automad-package",
+  "license":"MIT",
+  "keywords":["extension","automad","plandalf"],
+  "authors":[{"name":"Mitchell Flindell"}],
+  "require":{"php":">=7.4","automad/package-installer":"^1.1"},
+  "autoload":{"classmap":["Plandalf.php"]},
+  "scripts":{"test":"@php tests.php"}
+}
